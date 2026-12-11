@@ -1,0 +1,15 @@
+==============================================
+              SYSTEM REPORT
+==============================================
+CPU Usage: User: 4.8 % System: 0.0 % Idle: 90.3%
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       867Mi        13Gi        43Mi       855Mi        14Gi
+
+Disk Usage: 38%
+Disk usage is ok
+Memory Available: 94%
+
+Internet: CONNECTED
+Generated at: Fri Dec 11 04:11:29 PST 2026
